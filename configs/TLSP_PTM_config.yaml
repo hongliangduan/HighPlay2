@@ -1,0 +1,47 @@
+cys_num: 2
+distance_constraints: []
+fixed_group:
+- 0
+- 3
+- 1
+- 2
+gpu_index: 3
+init_model: null
+initial_ligand_seq: C________C
+is_nc_cyclic: false
+jumpout_num: 30
+ligand_seq_locked_mask: []
+max_ligand_extend_length: 14
+max_run_time: 12.0
+model_path: /data/soft/AF3-Model/
+num_iterations: 1000
+num_samples: 3
+only_loss: true
+output_dir: ../output/TLSP/
+padding_length: 160
+peptide_length: 10
+plDDT_only: false
+pocket:
+  A:
+  - 33
+  - 34
+  - 35
+  - 36
+  - 37
+  - 38
+  - 39
+  - 40
+  - 41
+  - 42
+  - 43
+  - 122
+  - 123
+  - 126
+random_init_ligand_seq: true
+receptor_data: ../output/TLSP/tlsp29-239_data.json
+receptor_name: TLSP_PTM_806
+receptor_seq:
+- MYDFTNCDFEKIKAAYLSTISKDLITYMSGTKSTEFNNTVSCSNRPHCLTEIQSLTFNPTAGCASLAKEMFAMKTKAALAIWCPGYSETQINATQAMKKRRKRKVTTNKCLEQVSQLQGLWRRFNRPLLKQQ
+use_fixed_group: false
+use_ptms: true
+user_restypes: ../user_extra_restypes.json

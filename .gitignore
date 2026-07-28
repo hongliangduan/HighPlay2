@@ -1,0 +1,16 @@
+/output
+/temp
+/__pycache__
+
+
+*.zip
+*.fasta
+*.pdb
+*.pyc
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.hdf
+*.csv
+*.log
